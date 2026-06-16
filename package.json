@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "tokens:build": "node scripts/build-tokens.mjs"
+  }
+}
